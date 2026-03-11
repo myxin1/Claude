@@ -1,0 +1,20 @@
+{
+  "name": "ui-ux-pro-max-skill",
+  "owner": {
+    "name": "myxin1",
+    "url": "https://github.com/myxin1"
+  },
+  "metadata": {
+    "description": "Marketplace for the UI/UX Pro Max skill",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ui-ux-pro-max-skill",
+      "source": "./ui-ux-pro-max-skill",
+      "description": "Comprehensive UI/UX design analysis and improvement skill covering WCAG accessibility, design systems, responsive layouts, color/typography, and interaction patterns.",
+      "category": "productivity",
+      "tags": ["ui", "ux", "design", "accessibility", "wcag", "tailwind", "css"]
+    }
+  ]
+}

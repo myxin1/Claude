@@ -1,0 +1,11 @@
+{
+  "name": "ui-ux-pro-max-skill",
+  "version": "1.0.0",
+  "description": "Comprehensive UI/UX design analysis and improvement skill for web and mobile projects. Covers design systems, WCAG accessibility, responsive layouts, color/typography, component architecture, and interaction patterns.",
+  "author": {
+    "name": "myxin1",
+    "url": "https://github.com/myxin1"
+  },
+  "license": "MIT",
+  "keywords": ["ui", "ux", "design", "accessibility", "wcag", "tailwind", "css", "responsive"]
+}
